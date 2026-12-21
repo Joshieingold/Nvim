@@ -169,7 +169,7 @@ return {
 		},
 
 		-- Explicitly off:
-		input = { enabled = false },
+		input = { enabled = true },
 		statuscolumn = { enabled = false },
 		words = { enabled = false },
 
