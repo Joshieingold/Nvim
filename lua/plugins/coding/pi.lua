@@ -6,6 +6,21 @@ return {
 				provider = "ollama",
 				model = "qwen3.5-8k:latest",
 				thinking = "off",
+				tools = {},
+				skills = false,
+				extensions = false,
+				context = {
+					max_bytes = 8000,
+					ask = {
+						surrounding_lines = 20,
+					},
+					selection = {
+						surrounding_lines = 10,
+					},
+					diagnostics = {
+						enabled = false,
+					},
+				},
 				append_system_prompt = [[
                 You are my coding pair programmer inside Neovim
                 Focus On:
