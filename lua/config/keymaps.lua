@@ -16,6 +16,3 @@ map("n", "<leader>Y", '"+Y', { desc = "Yank to end of line to system clipboard" 
 
 -- Diagnostics
 map("n", "<leader>k", vim.diagnostic.open_float, { desc = "Show diagnostic under cursor" })
-
--- Harness
-map({ "n", "v" }, "<leader>ai", "<cmd>PiAsk<cr>", { desc = "Pi Ask" })
