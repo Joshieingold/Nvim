@@ -1,4 +1,4 @@
-local active = "rose_pine" -- "nordic_custom" | "blossom" | "nordic" | "rose_pine"
+local active = "matcha" -- "nordic_custom" | "blossom" | "nordic" | "rose_pine" | "matcha"
 
 return {
 	"AlexvZyl/nordic.nvim",
